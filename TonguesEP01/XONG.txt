@@ -1,0 +1,35 @@
+TonguesEP01 - DỰNG XONG - CHỜ THƯỞNG DUYỆT (Muse chỉ đăng sau khi Thưởng duyệt)
+
+Tập: How a South American Border Deal Put Spanish in Central Africa
+Link tải: https://github.com/bull6789/VideoTongues/raw/main/TonguesEP01/video/TonguesEP01.mp4
+Thời lượng: 9:00 (540,17 giây, khớp giọng đọc)
+Dung lượng: 86,4 MB (86.350.326 byte)
+Quy cách: 1920x1080, 30 fps, H.264, AAC 48 kHz; đo máy -16,1 LUFS, đỉnh -3,2 dB. Nhạc nền tự tổng hợp, thấp hơn giọng khoảng 16 dB.
+
+ĐOẠN BẢN ĐỒ 3D theo phong cách lemo-opuscar (map-explainer): tổng khoảng 66 giây
+- 0:00-0:33 mở đầu
+- 2:56-3:29 hiệp ước 1777-1778
+Mã cảnh viết mới theo tinh thần phong cách đó, không dùng mã, asset, giọng hay nhạc của phim demo. Phần còn lại vẽ lại bằng code theo nội dung asset 01-06.
+
+CHAPTERS (thời gian thật, dán vào mô tả)
+0:00 Spanish in Central Africa?
+0:33 A country in pieces
+1:06 Already multilingual
+1:39 The Portuguese claim
+2:06 The South American dispute
+2:56 The 1777–1778 swap
+3:28 A claim is not a language
+4:16 The British interlude
+4:56 Spain returns
+5:43 How Spanish actually spread
+6:50 Independence in 1968
+7:38 What bargain put it there?
+
+NGUỒN DỮ LIỆU BẢN ĐỒ: Natural Earth (phạm vi công cộng), qua gói npm world-atlas. Không dùng dữ liệu vệ tinh hay độ cao; bản đồ là sơ đồ, trên hình ghi "Schematic map, not to scale".
+
+MÃ CẢNH: đã lưu vào kho CongCuVideo (riêng tư), thư mục tongues/TonguesEP01_mo_dau/, gồm đoạn mở đầu và đoạn 1777-1778, dữ liệu bản đồ, phông, chay.bat và cau_hinh.json. Đã chạy thử trên Linux, chưa chạy thử được trên Windows hay GTX 1060.
+
+CẦN ĐỂ Ý KHI DUYỆT
+- Hình kiểm tra bằng khung trích, âm thanh chỉ đo bằng máy, chưa ai nghe lại.
+- 5:11-5:25: khung nét đứt "ONCE CLAIMED (SCHEMATIC)" chỉ minh họa vùng Tây Ban Nha từng đòi lớn hơn, không phải ranh giới lịch sử chính xác.
+- 0:05-0:26: chỉ tô các nước quanh Guinea Xích Đạo có tiếng Pháp hoặc Bồ Đào Nha là ngôn ngữ chính thức, không tô hết châu Phi.
