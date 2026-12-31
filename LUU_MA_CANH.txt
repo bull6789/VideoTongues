@@ -1,0 +1,7 @@
+Dặn bổ sung cho phiên Claude đang dựng TonguesEP01:
+
+Khi dựng xong, ngoài MP4 và XONG.txt đẩy lên kho VideoTongues, hãy lưu toàn bộ mã cảnh lemo-opuscar của đoạn mở đầu + đoạn bản đồ 1777-1778 (kèm file chạy, cấu hình render và ghi chú dữ liệu vệ tinh/độ cao đã dùng) vào kho CongCuVideo, thư mục tongues/.
+
+Mục đích: Thưởng sẽ test render lại đúng đoạn này trên PC GTX 1060 của anh để đo thời gian, dùng lại mã cảnh này, không viết lại cảnh tốn token lần hai.
+
+Nếu mã cảnh không lưu được vào CongCuVideo/tongues/ thì ghi rõ lý do trong XONG.txt.
